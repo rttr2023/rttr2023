@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Romain — Compétences</title>
+  <meta name="description" content="Compétences : dev web." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <a class="skip" href="#main">Aller au contenu</a>
+
+  <header class="header header-compact">
+    <div class="header-inner">
+      <nav class="nav">
+        <a class="brand" href="index.html" aria-label="Accueil">
+          <span class="logo">R</span>
+          <div class="brand-text">
+            <strong>Romain</strong>
+            <span class="muted">Développement Web</span>
+          </div>
+        </a>
+
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">
+          <span class="sr-only">Ouvrir le menu</span> ☰
+        </button>
+
+        <div class="nav-links" id="navLinks">
+          <a href="index.html">Accueil</a>
+          <a class="active" href="competences.html">Compétences</a>
+          <a href="parcours.html">Parcours</a>
+          <a href="contact.html">Contact</a>
+          <button class="theme-btn" id="themeBtn" type="button" aria-pressed="false"
+            title="Changer le thème">🌙</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Compétences</h2>
+          <p class="muted">Développement Web</p>
+        </div>
+
+        <div class="grid three">
+          <div class="card">
+            <h3>La base qui vous rend visible</h3>
+            <ul class="list">
+              <li>Structure optimisée pour Google</li>
+              <li>Navigation claire pour vos clients</li>
+              <li>Contenu organisé pour inspirer confiance</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>L’image qui rassure</h3>
+            <ul class="list">
+              <li>Design moderne et professionnel</li>
+              <li>Adapté à tous les écrans</li>
+              <li>Mise en valeur claire de vos services</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Ce qui transforme les visiteurs en prospects</h3>
+            <ul class="list">
+              <li>Formulaires simples et efficaces</li>
+              <li>Interactions engageantes</li>
+              <li>Expérience fluide qui donne envie de rester</li>
+            </ul>
+          </div>
+        </div>
+        <p></p>
+
+        <div class="card ratings">
+          <h3>Notes</h3>
+
+          <div class="rating-row">
+            <div class="rating-left">
+              <strong>HTML / CSS</strong>
+              <span class="muted">Front-end, responsive</span>
+            </div>
+            <div class="stars" aria-label="HTML/CSS : 4 sur 5">
+              <span class="on">★</span><span class="on">★</span><span class="on">★</span><span
+                class="on">★</span><span>★</span>
+            </div>
+          </div>
+
+          <div class="rating-row">
+            <div class="rating-left">
+              <strong>JavaScript</strong>
+              <span class="muted">DOM, interactions</span>
+            </div>
+            <div class="stars" aria-label="JavaScript : 3 sur 5">
+              <span class="on">★</span><span class="on">★</span><span class="on">★</span><span>★</span><span>★</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-row">
+      <p>© <span id="year"></span> Romain</p>
+      <p class="muted">HTML/CSS/JS</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

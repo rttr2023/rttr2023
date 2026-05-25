@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Romain | Développement Web</title>
+    <meta name="description" content="Romain, développeur web junior." />
+    <link rel="stylesheet" href="style.css" />
+    <meta name="google-site-verification" content="n3vvCYm-6M1Mo3oB4KgqXVnfuLPUAlCw2Xf8C5c_Br8" />
+</head>
+
+<body>
+    <a class="skip" href="#main">Aller au contenu</a>
+
+    <header class="header" id="top">
+        <!-- ✅ L’écart sur les côtés UNIQUEMENT EN HAUT -->
+        <div class="header-inner">
+            <nav class="nav">
+                <a class="brand" href="index.html" aria-label="Accueil">
+                    <span class="logo">R</span>
+                    <div class="brand-text">
+                        <strong>Romain</strong>
+                        <span class="muted">Développement Web</span>
+                    </div>
+                </a>
+
+                <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">
+                    <span class="sr-only">Ouvrir le menu</span> ☰
+                </button>
+
+                <div class="nav-links" id="navLinks">
+                    <a class="active" href="index.html">Accueil</a>
+                    <a href="competences.html">Compétences</a>
+                    <a href="parcours.html">Parcours</a>
+                    <a href="contact.html">Contact</a>
+                    <button class="theme-btn" id="themeBtn" type="button" aria-pressed="false"
+                        title="Changer le thème">🌙</button>
+                </div>
+            </nav>
+
+            <div class="hero">
+                <div class="hero-left">
+                    <p class="badge">Disponible pour la création de vos sites webs</p>
+
+                    <h1>
+                        Salut, moi c’est <span class="accent">Romain</span> 👋<br />
+                        <span class="typing" id="typing"></span>
+                    </h1>
+
+                    <p class="lead">
+                        Je développe des interfaces web propres et responsive (<strong>HTML / CSS /
+                            JavaScript</strong>).
+                    </p>
+
+                    <div class="hero-cta">
+                        <a class="btn ghost" href="contact.html">Me contacter</a>
+                    </div>
+
+                    <div class="stats">
+                        <div class="stat">
+                            <span class="stat-num" data-count="48" data-suffix="h">0</span>
+                            <span class="stat-label">Livraison rapide</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-num">+ de clients</span>
+                            <span class="stat-label">Site pensé pour convertir</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-num" data-count="100" data-suffix="% responsive">0</span>
+                            <span class="stat-label">Parfait sur mobile</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-right">
+                    <div class="card profile">
+                        <div class="avatar" aria-hidden="true">R</div>
+                        <div>
+                            <h2 class="card-title">Romain</h2>
+                            <p class="muted">Profil junior — motivé & rigoureux</p>
+                        </div>
+
+                        <div class="chips">
+                            <span class="chip">HTML</span>
+                            <span class="chip">CSS</span>
+                            <span class="chip">JavaScript</span>
+                        </div>
+
+                        <div class="mini">
+                            <p><strong>Email</strong> : <span class="muted">sallesromain.pro@gmail.com</span></p>
+                        </div>
+
+                        <div class="card-actions">
+                            <a class="btn small" href="contact.html">Contact</a>
+                            <a class="btn small ghost" href="competences.html">Compétences</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div><!-- /header-inner -->
+    </header>
+
+    <!-- Petit contenu (optionnel mais propre) -->
+    <main id="main">
+        <section class="section">
+            <div class="container">
+                <div class="section-head">
+                    <h2>En bref</h2>
+                    <p class="muted">Développement web</p>
+                </div>
+
+                <div class="grid two">
+                    <div class="card">
+                        <h3>Visibilité</h3>
+                        <p class="muted">
+                            Un site optimisé pour être trouvé et crédible en ligne.
+                        </p>
+                    </div>
+                    <div class="card">
+                        <h3>Conversion</h3>
+                        <p class="muted">
+                            Une structure pensée pour transformer les visiteurs en prospects.
+                        </p>
+                    </div>
+                    <div class="card">
+                        <h3>Simplicité</h3>
+                        <p class="muted">
+                            Une structure pensée pour transformer les visiteurs en prospects.
+                        </p>
+                    </div>
+                    <div class="card">
+                        <h3>Crédibilité</h3>
+                        <p class="muted">
+                            Une image professionnelle qui renforce la confiance et valorise votre activité.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-row">
+            <p>© <span id="year"></span> Romain</p>
+            <p class="muted">HTML/CSS/JS</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+
+
+</html>
